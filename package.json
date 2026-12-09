@@ -1,0 +1,1 @@
+{"name":"kds-devkit","version":"0.1.0","description":"Dependency-free HTTP and basic website QA CLI","type":"module","bin":{"kds-devkit":"src/cli.js"},"scripts":{"test":"node --test"},"engines":{"node":">=22"},"license":"MIT","files":["src","docs","README.md","LICENSE"]}
